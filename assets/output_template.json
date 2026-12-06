@@ -1,0 +1,23 @@
+{
+  "case_id": "",
+  "paper_title": null,
+  "status": "部分完成",
+  "assertions": [
+    {
+      "assertion_id": "A001",
+      "subject": "",
+      "relation": "",
+      "object": "",
+      "qualifiers": [],
+      "uncertainty_note": "",
+      "provenance": {
+        "source_paper": "",
+        "source_location": {"page": 0, "paragraph": ""},
+        "evidence_snippet": "",
+        "extraction_status": "direct"
+      }
+    }
+  ],
+  "uncertainties": [],
+  "source_files": []
+}
