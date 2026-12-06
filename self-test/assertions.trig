@@ -1,0 +1,402 @@
+@prefix :      <http://example.org/assertion-export/> .
+@prefix this:  <http://example.org/assertion-export/npaab356c3de36> .
+@prefix np:    <http://www.nanopub.org/nschema#> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+# ---- Head ----
+this:Head {
+  this: a np:Nanopublication ;
+    np:hasAssertion this:A001 ;
+    np:hasAssertion this:A002 ;
+    np:hasAssertion this:A003 ;
+    np:hasAssertion this:A004 ;
+    np:hasAssertion this:A005 ;
+    np:hasAssertion this:A006 ;
+    np:hasAssertion this:A007 ;
+    np:hasAssertion this:A008 ;
+    np:hasAssertion this:A009 ;
+    np:hasAssertion this:A010 ;
+    np:hasAssertion this:A011 ;
+    np:hasAssertion this:A012 ;
+    np:hasAssertion this:A013 ;
+    np:hasAssertion this:A014 ;
+    np:hasAssertion this:A015 ;
+    np:hasAssertion this:A016 ;
+    np:hasAssertion this:A017 ;
+    np:hasAssertion this:A018 ;
+    np:hasAssertion this:A019 ;
+    np:hasAssertion this:A020 ;
+    np:hasAssertion this:A021 ;
+    np:hasAssertion this:A022 ;
+    np:hasAssertion this:A023 ;
+    np:hasAssertion this:A024 ;
+    np:hasAssertion this:A025 ;
+    np:hasAssertion this:A026 ;
+    np:hasAssertion this:A027 ;
+    np:hasProvenance this:Provenance ;
+    np:hasPublicationInfo this:PubInfo .
+}
+
+# ---- Assertion graphs (one per assertion) ----
+this:A001 {
+  this:sub-ulm this:rel-enables this:obj-item .
+  this:sub-ulm dct:title "超声定位显微术（ULM）" .
+  this:rel-enables dct:title "enables" .
+  this:obj-item dct:title "超越常规超声成像分辨率极限的微血管血流高精度测量" .
+  this:A001 dct:description "qualifier: 利用造影微泡（MB）作为点目标" .
+}
+
+this:A002 {
+  this:sub-mb this:rel-essential-for this:obj-ulm .
+  this:sub-mb dct:title "微泡（MB）的稳健追踪" .
+  this:rel-essential-for dct:title "essential_for" .
+  this:obj-ulm dct:title "快速且高质量的 ULM 图像重建" .
+}
+
+this:A003 {
+  this:sub-mb this:rel-limited-by this:obj-item .
+  this:sub-mb dct:title "现有 MB 追踪方法" .
+  this:rel-limited-by dct:title "limited_by" .
+  this:obj-item dct:title "挑战性成像场景" .
+  this:A003 dct:description "qualifier: 高密度 MB 分布" .
+  this:A003 dct:description "qualifier: 快速血流" .
+  this:A003 dct:description "qualifier: 复杂流动动态" .
+}
+
+this:A004 {
+  this:sub-bi-lstm-mb this:rel-validated-on this:obj-item .
+  this:sub-bi-lstm-mb dct:title "所提 Bi-LSTM MB 配对追踪方法" .
+  this:rel-validated-on dct:title "validated_on" .
+  this:obj-item dct:title "仿真数据集" .
+  this:A004 dct:description "qualifier: 验证平台 1/4" .
+}
+
+this:A005 {
+  this:sub-bi-lstm-mb this:rel-validated-on this:obj-tissue-mimicking-flow-phantom .
+  this:sub-bi-lstm-mb dct:title "所提 Bi-LSTM MB 配对追踪方法" .
+  this:rel-validated-on dct:title "validated_on" .
+  this:obj-tissue-mimicking-flow-phantom dct:title "组织仿体流道（tissue-mimicking flow phantom）" .
+  this:A005 dct:description "qualifier: 验证平台 2/4" .
+}
+
+this:A006 {
+  this:sub-bi-lstm-mb this:rel-validated-on this:obj-item .
+  this:sub-bi-lstm-mb dct:title "所提 Bi-LSTM MB 配对追踪方法" .
+  this:rel-validated-on dct:title "validated_on" .
+  this:obj-item dct:title "小鼠脑（在体）" .
+  this:A006 dct:description "qualifier: 验证平台 3/4" .
+  this:A006 dct:description "qualifier: 在体实验" .
+}
+
+this:A007 {
+  this:sub-bi-lstm-mb this:rel-validated-on this:obj-item .
+  this:sub-bi-lstm-mb dct:title "所提 Bi-LSTM MB 配对追踪方法" .
+  this:rel-validated-on dct:title "validated_on" .
+  this:obj-item dct:title "大鼠脑（在体）" .
+  this:A007 dct:description "qualifier: 验证平台 4/4" .
+  this:A007 dct:description "qualifier: 在体实验" .
+}
+
+this:A008 {
+  this:sub-mb this:rel-measured-as this:obj-12-5-125-mbs-mm2-100 .
+  this:sub-mb dct:title "仿真测试集 MB 密度" .
+  this:rel-measured-as dct:title "measured_as" .
+  this:obj-12-5-125-mbs-mm2-100 dct:title "12.5–125 MBs/mm2，每个密度 100 个测试样本" .
+  this:A008 dct:description "qualifier: 仿真测试集" .
+}
+
+this:A009 {
+  this:sub-item this:rel-measured-as this:obj-98-56-mm-s .
+  this:sub-item dct:title "仿真低运动速度上限" .
+  this:rel-measured-as dct:title "measured_as" .
+  this:obj-98-56-mm-s dct:title "98.56 mm/s" .
+  this:A009 dct:description "qualifier: 仿真测试集" .
+}
+
+this:A010 {
+  this:sub-item this:rel-measured-as this:obj-147-84-mm-s .
+  this:sub-item dct:title "仿真高运动速度上限" .
+  this:rel-measured-as dct:title "measured_as" .
+  this:obj-147-84-mm-s dct:title "147.84 mm/s" .
+  this:A010 dct:description "qualifier: 仿真测试集" .
+}
+
+this:A011 {
+  this:sub-bi-lstm this:rel-outperforms this:obj-lsa-distance .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对" .
+  this:rel-outperforms dct:title "outperforms" .
+  this:obj-lsa-distance dct:title "LSA-distance 配对" .
+  this:A011 dct:description "qualifier: 大多数仿真场景" .
+  this:A011 dct:description "qualifier: 例外：20 MBs/mm2 低 MB 速度" .
+  this:A011 dct:description "qualifier: 评价指标：配对准确率" .
+}
+
+this:A012 {
+  this:sub-bi-lstm this:rel-outperforms this:obj-lsa-fusion .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对" .
+  this:rel-outperforms dct:title "outperforms" .
+  this:obj-lsa-fusion dct:title "LSA-fusion 配对" .
+  this:A012 dct:description "qualifier: 大多数仿真场景" .
+  this:A012 dct:description "qualifier: 例外：20 MBs/mm2 低 MB 速度" .
+  this:A012 dct:description "qualifier: 评价指标：配对准确率" .
+}
+
+this:A013 {
+  this:sub-bi-lstm this:rel-outperforms this:obj-lsa-fusion .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对" .
+  this:rel-outperforms dct:title "outperforms" .
+  this:obj-lsa-fusion dct:title "LSA-fusion 配对" .
+  this:A013 dct:description "qualifier: 低速度集 >60 MBs/mm2" .
+  this:A013 dct:description "qualifier: 高速度集 >40 MBs/mm2" .
+  this:A013 dct:description "qualifier: t 检验统计显著" .
+}
+
+this:A014 {
+  this:sub-bi-lstm this:rel-no-notable-improvement-over this:obj-lsa-fusion .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对" .
+  this:rel-no-notable-improvement-over dct:title "未能显著优于（no notable improvement over）" .
+  this:obj-lsa-fusion dct:title "LSA-fusion 配对" .
+  this:A014 dct:description "qualifier: 低运动集 <50 MBs/mm2" .
+  this:A014 dct:description "qualifier: 高运动集 <37 MBs/mm2" .
+  this:A014 dct:description "qualifier: t 检验" .
+}
+
+this:A015 {
+  this:sub-bi-lstm this:rel-measured-as this:obj-29-4 .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对准确率" .
+  this:rel-measured-as dct:title "measured_as" .
+  this:obj-29-4 dct:title "29.4%" .
+  this:A015 dct:description "qualifier: 80 MBs/mm2" .
+  this:A015 dct:description "qualifier: 高 MB 速度" .
+  this:A015 dct:description "qualifier: 仿真数据" .
+  this:A015 dct:description "qualifier: 同行 LSA-distance 21.8%、LSA-fusion 23.9%" .
+}
+
+this:A016 {
+  this:sub-lsa-distance this:rel-underestimates this:obj-item .
+  this:sub-lsa-distance dct:title "LSA-distance 流速测量" .
+  this:rel-underestimates dct:title "underestimates" .
+  this:obj-item dct:title "流速" .
+  this:A016 dct:description "qualifier: 组织仿体流道实验" .
+  this:A016 dct:description "qualifier: 低估偏差随流速增加而更显著" .
+}
+
+this:A017 {
+  this:sub-lsa-distance this:rel-produces this:obj-item .
+  this:sub-lsa-distance dct:title "LSA-distance 配对" .
+  this:rel-produces dct:title "produces" .
+  this:obj-item dct:title "质量最低的速度图重建" .
+  this:A017 dct:description "qualifier: 在体小鼠脑实验" .
+  this:A017 dct:description "qualifier: 评价维度：血管完整性与流速估计波动" .
+}
+
+this:A018 {
+  this:sub-bi-lstm this:rel-reduces this:obj-item .
+  this:sub-bi-lstm dct:title "Bi-LSTM 重建" .
+  this:rel-reduces dct:title "reduces" .
+  this:obj-item dct:title "碎片化轨迹数量" .
+  this:A018 dct:description "qualifier: 在体小鼠脑皮层区" .
+  this:A018 dct:description "qualifier: Figure 6(f)(i)" .
+  this:A018 dct:description "qualifier: 三种方法中血管外观最平滑" .
+}
+
+this:A019 {
+  this:sub-item this:rel-attributed-to this:obj-mb .
+  this:sub-item dct:title "皮层区追踪改善的原因" .
+  this:rel-attributed-to dct:title "attributed_to" .
+  this:obj-mb dct:title "更高效准确地利用 MB 定位结果重建血管图" .
+  this:A019 dct:description "qualifier: 作者推测（may be attributed）" .
+  this:A019 dct:description "qualifier: 对照：假配对产生的低持久性轨迹被持久性控制剔除" .
+}
+
+this:A020 {
+  this:sub-bi-lstm this:rel-produces this:obj-item .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对" .
+  this:rel-produces dct:title "produces" .
+  this:obj-item dct:title "两条紧邻反向血流血管的干净分离与清晰抛物线流速剖面" .
+  this:A020 dct:description "qualifier: 在体小鼠脑皮层" .
+  this:A020 dct:description "qualifier: Figure 6(p)" .
+}
+
+this:A021 {
+  this:sub-lsa-fusion this:rel-underestimates this:obj-item .
+  this:sub-lsa-fusion dct:title "LSA-fusion 流速重建" .
+  this:rel-underestimates dct:title "underestimates" .
+  this:obj-item dct:title "流速" .
+  this:A021 dct:description "qualifier: 在体小鼠脑 Figure 6(p)" .
+  this:A021 dct:description "qualifier: 作者由流道仿体实验观测推断：假追踪所致" .
+}
+
+this:A022 {
+  this:sub-bi-lstm this:rel-delivers this:obj-item .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对" .
+  this:rel-delivers dct:title "delivers" .
+  this:obj-item dct:title "最完整的重建" .
+  this:A022 dct:description "qualifier: 在体大鼠脑实验" .
+  this:A022 dct:description "qualifier: 速度图与定向血管图均成立" .
+  this:A022 dct:description "qualifier: Figure 7" .
+}
+
+this:A023 {
+  this:sub-bi-lstm this:rel-has-property this:obj-item .
+  this:sub-bi-lstm dct:title "Bi-LSTM 方法" .
+  this:rel-has-property dct:title "has_property" .
+  this:obj-item dct:title "对不同成像设置与不同动物模型的稳健泛化能力" .
+  this:A023 dct:description "qualifier: 由 Figure 7 结果指示（indicate）" .
+  this:A023 dct:description "qualifier: 训练用仿真数据与大鼠数据换能器不同" .
+}
+
+this:A024 {
+  this:sub-bi-lstm this:rel-defined-as this:obj-mb .
+  this:sub-bi-lstm dct:title "Bi-LSTM 层的输入序列" .
+  this:rel-defined-as dct:title "defined_as" .
+  this:obj-mb dct:title "单个 MB 检测在一帧中的候选关联代价序列" .
+  this:A024 dct:description "qualifier: 不是常规意义上的时间序列（否定保留）" .
+}
+
+this:A025 {
+  this:sub-lstm this:rel-limited-by this:obj-item .
+  this:sub-lstm dct:title "LSTM 的信息保持能力" .
+  this:rel-limited-by dct:title "limited_by" .
+  this:obj-item dct:title "内部状态（细胞状态与隐藏状态）的规模" .
+  this:A025 dct:description "qualifier: 作者指出的方法局限" .
+}
+
+this:A026 {
+  this:sub-bi-lstm this:rel-affected-by this:obj-item .
+  this:sub-bi-lstm dct:title "Bi-LSTM 配对方法性能" .
+  this:rel-affected-by dct:title "affected_by" .
+  this:obj-item dct:title "训练数据质量" .
+  this:A026 dct:description "qualifier: 作者指出：largely affected" .
+}
+
+this:A027 {
+  this:sub-item this:rel-does-not-assume this:obj-mb .
+  this:sub-item dct:title "训练数据生成流程" .
+  this:rel-does-not-assume dct:title "does_not_assume" .
+  this:obj-mb dct:title "运动模型与 MB 空间分布的底层血管结构" .
+  this:A027 dct:description "qualifier: 否定陈述，保留：既未假设运动模型，也未施加血管结构" .
+  this:A027 dct:description "qualifier: 目的：泛化性" .
+}
+
+# ---- Provenance ----
+this:Provenance {
+  this:A001 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 1, Abstract" ;
+    dct:description "evidence: Ultrasound localization microscopy (ULM) enabled high-accuracy measurements of microvessel flow beyond the resolution limit of conventional ultrasound imaging by utilizing contrast microbubbles (MBs) as point targets." ;
+    dct:type "direct" .
+  this:A002 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 1, Abstract" ;
+    dct:description "evidence: Robust tracking of MBs is an essential task for fast and high-quality ULM image reconstruction." ;
+    dct:type "direct" .
+  this:A003 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 1, Abstract" ;
+    dct:description "evidence: Existing MB tracking methods suffer from challenging imaging scenarios such as high-density MB distributions, fast blood flow, and complex flow dynamics." ;
+    dct:type "direct" .
+  this:A004 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 1, Abstract" ;
+    dct:description "evidence: The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain." ;
+    dct:type "direct" .
+  this:A005 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 1, Abstract" ;
+    dct:description "evidence: The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain." ;
+    dct:type "direct" .
+  this:A006 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 1, Abstract" ;
+    dct:description "evidence: The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain." ;
+    dct:type "direct" .
+  this:A007 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 1, Abstract" ;
+    dct:description "evidence: The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain." ;
+    dct:type "direct" .
+  this:A008 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 6, §III.A, para.1" ;
+    dct:description "evidence: we generated testing samples with different MB densities ranging from of 12.5-125 MBs/mm2, with 100 testing samples generated for each MB density." ;
+    dct:type "direct" .
+  this:A009 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 6, §III.A, para.1" ;
+    dct:description "evidence: we simulated a set of low movement velocity of up to 98.56 mm/s and high velocity of up to 147.84 mm/s." ;
+    dct:type "direct" .
+  this:A010 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 6, §III.A, para.1" ;
+    dct:description "evidence: we simulated a set of low movement velocity of up to 98.56 mm/s and high velocity of up to 147.84 mm/s." ;
+    dct:type "direct" .
+  this:A011 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 7, §III.A, para.2" ;
+    dct:description "evidence: Bi-LSTM achieved the best pairing performance for most scenarios, with the exception of low concentration (20 MBs/mm2) with low MB velocity." ;
+    dct:type "direct" .
+  this:A012 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 7, §III.A, para.2" ;
+    dct:description "evidence: Bi-LSTM achieved the best pairing performance for most scenarios, with the exception of low concentration (20 MBs/mm2) with low MB velocity." ;
+    dct:type "direct" .
+  this:A013 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 7, §III.A, para.2" ;
+    dct:description "evidence: for higher concentrations of >60 MBs/mm2 in the low MB velocity set and >40 MBs/mm2 in the high velocity set, statistically significant improvement of Bi-LSTM pairing over LSA-fusion pairing is observed." ;
+    dct:type "direct" .
+  this:A014 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 7, §III.A, para.2" ;
+    dct:description "evidence: Bi-LSTM was unable to provide further notable improvement over LSA-fusion for <50 MBs/mm2 in the low MB movement set and <37 MBs/mm2 in the high movement set, as indicated by t-test." ;
+    dct:type "direct" .
+  this:A015 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 7, Table I" ;
+    dct:description "evidence: High 21.8 23.9 29.4" ;
+    dct:type "direct" .
+  this:A016 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 7, §III.B, para.1" ;
+    dct:description "evidence: The LSA-distance velocity measurement has an obvious underestimation bias, which becomes more significant as flow velocity increases." ;
+    dct:type "direct" .
+  this:A017 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 8, §III.C, para.1" ;
+    dct:description "evidence: the LSA-distance pairing resulted in velocity map reconstructions with lowest quality in the context of vessel completeness and variations in flow velocity estimation." ;
+    dct:type "direct" .
+  this:A018 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 8, §III.C, para.2" ;
+    dct:description "evidence: demonstrated a better pairing performance as evidenced by the reduced number of fragmented tracks and the smoothest appearance of vessels." ;
+    dct:type "direct" .
+  this:A019 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 8, §III.C, para.2" ;
+    dct:description "evidence: This improvement may be attributed to the more efficient and accurate use of MB localizations towards the reconstruction of vessel maps" ;
+    dct:type "direct" .
+  this:A020 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 10, §III.C, para.3" ;
+    dct:description "evidence: Bi-LSTM was able to produce a clean separation of both vessels with clear parabolic flow profiles." ;
+    dct:type "direct" .
+  this:A021 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 10, §III.C, para.3" ;
+    dct:description "evidence: we believe it is more likely that the LSA-fusion underestimated the flow velocity due to false tracking." ;
+    dct:type "inferred" .
+  this:A022 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 11, §III.D, para.1" ;
+    dct:description "evidence: For both the velocity map and the directional vessel map, Bi-LSTM delivered the most complete reconstruction with clear delineation of individual vessels." ;
+    dct:type "direct" .
+  this:A023 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 11, §III.D, para.3" ;
+    dct:description "evidence: the proposed Bi-LSTM method has robust generalizability for different imaging settings on different animal models." ;
+    dct:type "direct" .
+  this:A024 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 11, §IV, para.1" ;
+    dct:description "evidence: the input sequence to the Bi-LSTM layers was not a temporal sequence in the regular sense, but rather the sequence of the possible association costs for a MB detection in one frame." ;
+    dct:type "direct" .
+  this:A025 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 11, §IV, para.1" ;
+    dct:description "evidence: the ability of retaining information in the LSTM is limited by the size of its internal states (cell states and hidden states)." ;
+    dct:type "direct" .
+  this:A026 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 12, §IV, para.3" ;
+    dct:description "evidence: The performance of Bi-LSTM pairing method is largely affected by the quality of the training data." ;
+    dct:type "direct" .
+  this:A027 prov:wasDerivedFrom "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:bibliographicCitation "page 12, §IV, para.3" ;
+    dct:description "evidence: we did not assume any motion model, nor did we apply any underlying vessel structure to the spatial distribution of the MBs." ;
+    dct:type "direct" .
+}
+
+# ---- Publication Info ----
+this:PubInfo {
+  this: dct:creator "SciMaster self-test" ;
+    dct:created "2026-12-06T14:17:28.933957+00:00"^^xsd:dateTime ;
+    dct:source "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network" ;
+    dct:description "Lightweight export; sign and publish with nanopub-py for a formal nanopublication." .
+}

@@ -1,0 +1,529 @@
+{
+  "case_id": "self-test-001（作者自测，非平台正式案例）",
+  "paper_title": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+  "status": "成功",
+  "assertions": [
+    {
+      "assertion_id": "A001",
+      "subject": "超声定位显微术（ULM）",
+      "relation": "enables",
+      "object": "超越常规超声成像分辨率极限的微血管血流高精度测量",
+      "qualifiers": [
+        "利用造影微泡（MB）作为点目标"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 1,
+          "paragraph": "Abstract"
+        },
+        "evidence_snippet": "Ultrasound localization microscopy (ULM) enabled high-accuracy measurements of microvessel flow beyond the resolution limit of conventional ultrasound imaging by utilizing contrast microbubbles (MBs) as point targets.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A002",
+      "subject": "微泡（MB）的稳健追踪",
+      "relation": "essential_for",
+      "object": "快速且高质量的 ULM 图像重建",
+      "qualifiers": [],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 1,
+          "paragraph": "Abstract"
+        },
+        "evidence_snippet": "Robust tracking of MBs is an essential task for fast and high-quality ULM image reconstruction.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A003",
+      "subject": "现有 MB 追踪方法",
+      "relation": "limited_by",
+      "object": "挑战性成像场景",
+      "qualifiers": [
+        "高密度 MB 分布",
+        "快速血流",
+        "复杂流动动态"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 1,
+          "paragraph": "Abstract"
+        },
+        "evidence_snippet": "Existing MB tracking methods suffer from challenging imaging scenarios such as high-density MB distributions, fast blood flow, and complex flow dynamics.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A004",
+      "subject": "所提 Bi-LSTM MB 配对追踪方法",
+      "relation": "validated_on",
+      "object": "仿真数据集",
+      "qualifiers": [
+        "验证平台 1/4"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 1,
+          "paragraph": "Abstract"
+        },
+        "evidence_snippet": "The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A005",
+      "subject": "所提 Bi-LSTM MB 配对追踪方法",
+      "relation": "validated_on",
+      "object": "组织仿体流道（tissue-mimicking flow phantom）",
+      "qualifiers": [
+        "验证平台 2/4"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 1,
+          "paragraph": "Abstract"
+        },
+        "evidence_snippet": "The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A006",
+      "subject": "所提 Bi-LSTM MB 配对追踪方法",
+      "relation": "validated_on",
+      "object": "小鼠脑（在体）",
+      "qualifiers": [
+        "验证平台 3/4",
+        "在体实验"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 1,
+          "paragraph": "Abstract"
+        },
+        "evidence_snippet": "The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A007",
+      "subject": "所提 Bi-LSTM MB 配对追踪方法",
+      "relation": "validated_on",
+      "object": "大鼠脑（在体）",
+      "qualifiers": [
+        "验证平台 4/4",
+        "在体实验"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 1,
+          "paragraph": "Abstract"
+        },
+        "evidence_snippet": "The method was validated on a simulation data set, a tissue-mimicking flow phantom, and in vivo on a mouse and rat brain.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A008",
+      "subject": "仿真测试集 MB 密度",
+      "relation": "measured_as",
+      "object": "12.5–125 MBs/mm2，每个密度 100 个测试样本",
+      "qualifiers": [
+        "仿真测试集"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 6,
+          "paragraph": "§III.A, para.1"
+        },
+        "evidence_snippet": "we generated testing samples with different MB densities ranging from of 12.5-125 MBs/mm2, with 100 testing samples generated for each MB density.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A009",
+      "subject": "仿真低运动速度上限",
+      "relation": "measured_as",
+      "object": "98.56 mm/s",
+      "qualifiers": [
+        "仿真测试集"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 6,
+          "paragraph": "§III.A, para.1"
+        },
+        "evidence_snippet": "we simulated a set of low movement velocity of up to 98.56 mm/s and high velocity of up to 147.84 mm/s.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A010",
+      "subject": "仿真高运动速度上限",
+      "relation": "measured_as",
+      "object": "147.84 mm/s",
+      "qualifiers": [
+        "仿真测试集"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 6,
+          "paragraph": "§III.A, para.1"
+        },
+        "evidence_snippet": "we simulated a set of low movement velocity of up to 98.56 mm/s and high velocity of up to 147.84 mm/s.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A011",
+      "subject": "Bi-LSTM 配对",
+      "relation": "outperforms",
+      "object": "LSA-distance 配对",
+      "qualifiers": [
+        "大多数仿真场景",
+        "例外：20 MBs/mm2 低 MB 速度",
+        "评价指标：配对准确率"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 7,
+          "paragraph": "§III.A, para.2"
+        },
+        "evidence_snippet": "Bi-LSTM achieved the best pairing performance for most scenarios, with the exception of low concentration (20 MBs/mm2) with low MB velocity.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A012",
+      "subject": "Bi-LSTM 配对",
+      "relation": "outperforms",
+      "object": "LSA-fusion 配对",
+      "qualifiers": [
+        "大多数仿真场景",
+        "例外：20 MBs/mm2 低 MB 速度",
+        "评价指标：配对准确率"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 7,
+          "paragraph": "§III.A, para.2"
+        },
+        "evidence_snippet": "Bi-LSTM achieved the best pairing performance for most scenarios, with the exception of low concentration (20 MBs/mm2) with low MB velocity.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A013",
+      "subject": "Bi-LSTM 配对",
+      "relation": "outperforms",
+      "object": "LSA-fusion 配对",
+      "qualifiers": [
+        "低速度集 >60 MBs/mm2",
+        "高速度集 >40 MBs/mm2",
+        "t 检验统计显著"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 7,
+          "paragraph": "§III.A, para.2"
+        },
+        "evidence_snippet": "for higher concentrations of >60 MBs/mm2 in the low MB velocity set and >40 MBs/mm2 in the high velocity set, statistically significant improvement of Bi-LSTM pairing over LSA-fusion pairing is observed.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A014",
+      "subject": "Bi-LSTM 配对",
+      "relation": "未能显著优于（no notable improvement over）",
+      "object": "LSA-fusion 配对",
+      "qualifiers": [
+        "低运动集 <50 MBs/mm2",
+        "高运动集 <37 MBs/mm2",
+        "t 检验"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 7,
+          "paragraph": "§III.A, para.2"
+        },
+        "evidence_snippet": "Bi-LSTM was unable to provide further notable improvement over LSA-fusion for <50 MBs/mm2 in the low MB movement set and <37 MBs/mm2 in the high movement set, as indicated by t-test.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A015",
+      "subject": "Bi-LSTM 配对准确率",
+      "relation": "measured_as",
+      "object": "29.4%",
+      "qualifiers": [
+        "80 MBs/mm2",
+        "高 MB 速度",
+        "仿真数据",
+        "同行 LSA-distance 21.8%、LSA-fusion 23.9%"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 7,
+          "paragraph": "Table I"
+        },
+        "evidence_snippet": "High 21.8 23.9 29.4",
+        "extraction_status": "direct"
+      },
+      "uncertainty_note": "数值取自 Table I 数据行，列归属（LSA-distance/LSA-fusion/Bi-LSTM）依据同页表头核对，表头与数据行在文字层中不相邻"
+    },
+    {
+      "assertion_id": "A016",
+      "subject": "LSA-distance 流速测量",
+      "relation": "underestimates",
+      "object": "流速",
+      "qualifiers": [
+        "组织仿体流道实验",
+        "低估偏差随流速增加而更显著"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 7,
+          "paragraph": "§III.B, para.1"
+        },
+        "evidence_snippet": "The LSA-distance velocity measurement has an obvious underestimation bias, which becomes more significant as flow velocity increases.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A017",
+      "subject": "LSA-distance 配对",
+      "relation": "produces",
+      "object": "质量最低的速度图重建",
+      "qualifiers": [
+        "在体小鼠脑实验",
+        "评价维度：血管完整性与流速估计波动"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 8,
+          "paragraph": "§III.C, para.1"
+        },
+        "evidence_snippet": "the LSA-distance pairing resulted in velocity map reconstructions with lowest quality in the context of vessel completeness and variations in flow velocity estimation.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A018",
+      "subject": "Bi-LSTM 重建",
+      "relation": "reduces",
+      "object": "碎片化轨迹数量",
+      "qualifiers": [
+        "在体小鼠脑皮层区",
+        "Figure 6(f)(i)",
+        "三种方法中血管外观最平滑"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 8,
+          "paragraph": "§III.C, para.2"
+        },
+        "evidence_snippet": "demonstrated a better pairing performance as evidenced by the reduced number of fragmented tracks and the smoothest appearance of vessels.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A019",
+      "subject": "皮层区追踪改善的原因",
+      "relation": "attributed_to",
+      "object": "更高效准确地利用 MB 定位结果重建血管图",
+      "qualifiers": [
+        "作者推测（may be attributed）",
+        "对照：假配对产生的低持久性轨迹被持久性控制剔除"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 8,
+          "paragraph": "§III.C, para.2"
+        },
+        "evidence_snippet": "This improvement may be attributed to the more efficient and accurate use of MB localizations towards the reconstruction of vessel maps",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A020",
+      "subject": "Bi-LSTM 配对",
+      "relation": "produces",
+      "object": "两条紧邻反向血流血管的干净分离与清晰抛物线流速剖面",
+      "qualifiers": [
+        "在体小鼠脑皮层",
+        "Figure 6(p)"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 10,
+          "paragraph": "§III.C, para.3"
+        },
+        "evidence_snippet": "Bi-LSTM was able to produce a clean separation of both vessels with clear parabolic flow profiles.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A021",
+      "subject": "LSA-fusion 流速重建",
+      "relation": "underestimates",
+      "object": "流速",
+      "qualifiers": [
+        "在体小鼠脑 Figure 6(p)",
+        "作者由流道仿体实验观测推断：假追踪所致"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 10,
+          "paragraph": "§III.C, para.3"
+        },
+        "evidence_snippet": "we believe it is more likely that the LSA-fusion underestimated the flow velocity due to false tracking.",
+        "extraction_status": "inferred"
+      },
+      "uncertainty_note": "作者基于流道仿体实验观测对体内结果作出的推断，非该体内数据的直接测量结论"
+    },
+    {
+      "assertion_id": "A022",
+      "subject": "Bi-LSTM 配对",
+      "relation": "delivers",
+      "object": "最完整的重建",
+      "qualifiers": [
+        "在体大鼠脑实验",
+        "速度图与定向血管图均成立",
+        "Figure 7"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 11,
+          "paragraph": "§III.D, para.1"
+        },
+        "evidence_snippet": "For both the velocity map and the directional vessel map, Bi-LSTM delivered the most complete reconstruction with clear delineation of individual vessels.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A023",
+      "subject": "Bi-LSTM 方法",
+      "relation": "has_property",
+      "object": "对不同成像设置与不同动物模型的稳健泛化能力",
+      "qualifiers": [
+        "由 Figure 7 结果指示（indicate）",
+        "训练用仿真数据与大鼠数据换能器不同"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 11,
+          "paragraph": "§III.D, para.3"
+        },
+        "evidence_snippet": "the proposed Bi-LSTM method has robust generalizability for different imaging settings on different animal models.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A024",
+      "subject": "Bi-LSTM 层的输入序列",
+      "relation": "defined_as",
+      "object": "单个 MB 检测在一帧中的候选关联代价序列",
+      "qualifiers": [
+        "不是常规意义上的时间序列（否定保留）"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 11,
+          "paragraph": "§IV, para.1"
+        },
+        "evidence_snippet": "the input sequence to the Bi-LSTM layers was not a temporal sequence in the regular sense, but rather the sequence of the possible association costs for a MB detection in one frame.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A025",
+      "subject": "LSTM 的信息保持能力",
+      "relation": "limited_by",
+      "object": "内部状态（细胞状态与隐藏状态）的规模",
+      "qualifiers": [
+        "作者指出的方法局限"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 11,
+          "paragraph": "§IV, para.1"
+        },
+        "evidence_snippet": "the ability of retaining information in the LSTM is limited by the size of its internal states (cell states and hidden states).",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A026",
+      "subject": "Bi-LSTM 配对方法性能",
+      "relation": "affected_by",
+      "object": "训练数据质量",
+      "qualifiers": [
+        "作者指出：largely affected"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 12,
+          "paragraph": "§IV, para.3"
+        },
+        "evidence_snippet": "The performance of Bi-LSTM pairing method is largely affected by the quality of the training data.",
+        "extraction_status": "direct"
+      }
+    },
+    {
+      "assertion_id": "A027",
+      "subject": "训练数据生成流程",
+      "relation": "does_not_assume",
+      "object": "运动模型与 MB 空间分布的底层血管结构",
+      "qualifiers": [
+        "否定陈述，保留：既未假设运动模型，也未施加血管结构",
+        "目的：泛化性"
+      ],
+      "provenance": {
+        "source_paper": "Improved Microbubble Tracking for Super-Resolution Ultrasound Localization Microscopy using a Bi-Directional Long Short-term Memory Neural Network",
+        "source_location": {
+          "page": 12,
+          "paragraph": "§IV, para.3"
+        },
+        "evidence_snippet": "we did not assume any motion model, nor did we apply any underlying vessel structure to the spatial distribution of the MBs.",
+        "extraction_status": "direct"
+      }
+    }
+  ],
+  "uncertainties": [
+    "relation 受控词表之外的回退：enables、essential_for、limited_by、validated_on、produces、delivers、attributed_to、affected_by、does_not_assume、「未能显著优于」按原文动词短语填写",
+    "A015 数值的列归属依赖 Table I 同页表头，表头与数据行在文字层中不相邻，已人工核对",
+    "第 8 页存在原文交叉引用错误（\"Error! Reference source not found.\"），属材料本身缺陷，相关图注编号以正文其他位置为准",
+    "图内视觉证据（轨迹形态、血管外观）仅以正文文字描述为据，未对图像像素做独立判读",
+    "解析范围：摘要、§III 结果、§IV 讨论、§V 结论中的关键结论段落；方法学细节（§II）未逐句拆解"
+  ],
+  "source_files": [
+    "/bohr-workspace/user-files/playground/4_Pengfei Song_2025_Improved Microbubble tracking for super resolution ultrasound localization microscopy using a Bi directional long short term memory neural network.pdf"
+  ]
+}
